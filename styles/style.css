@@ -1,0 +1,80 @@
+:root {
+  --border-radius-container: 30px;
+  --background-color-light-fon: rgb(164, 164, 164);
+  --background-color-dark-fon: #565656;
+  --color-light-fon: #000;
+  --color-dark-fon: #fc9999;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--background-color-light-fon);
+  color: var(--color-light-fon);
+}
+
+body.dark-theme {
+      background-color: var(--background-color-dark-fon); /* Темная тема */
+      color: var(--color-dark-fon);
+    }
+
+.container {
+  max-width: 1600px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 15px 20px;
+  border-radius: var(--border-radius-container);
+}
+.wrapper {
+  padding: 20px;
+}
+.header {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+}
+.logo {
+  font-size: 24px;
+  color: black;
+}
+.nav {
+  display: flex;
+  gap: 30px;
+  font-size: 17px;
+}
+.link {
+  padding: auto;
+  color: black;
+  padding: 12px;
+}
+.link__active {
+  color: black;
+  font-weight: bolder;
+  background-color: var(--background-color-fon);
+  padding: 12px;
+  border-radius: var(--border-radius-container);
+}
+.link:hover {
+  background-color: var(--background-color-fon);
+  padding: 12px;
+  border-radius: var(--border-radius-container);
+}
+
+/* переключение фона */
+
+
+
+
+.profile {
+  display: flex;
+  align-items: center;
+}
+.profile img {
+  width: 40px;
+  height: 40px;
+}
+.profile__img {
+  width: 20px;
+  height: 20px;
+}

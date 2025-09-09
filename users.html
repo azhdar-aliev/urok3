@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/users.css" />
+    <title>Users</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header container">
+        <a href="./index.html" class="logo">Ecomora</a>
+        <nav class="nav">
+          <a href="./daschbord.html" class="link">Dashboard</a>
+          <a href="./index.html" class="link">Products</a>
+          <a href="" class="link">Purchases</a>
+          <a href="./users.html" class="link__active">Users</a>
+          <a href="" class="link">Analytics</a>
+          <a href="" class="link">Setings</a>
+        </nav>
+        <div class="profile">
+          <img src="./img/img.png" alt="" />
+          <p>Adriano Darvin</p>
+          <img class="profile__img" src="./img/care.svg" alt="" />
+        </div>
+      </header>
+
+      <label class="switch">
+        <input type="checkbox" class="switch__input" id="switch__input" />
+        <span class="switch__slider"></span>
+      </label>
+
+      <section class="users container">
+        <div class="users-title">
+          <h3 class="title">Users</h3>
+          <button class="add-user">
+            <h3>Add User +</h3>
+          </button>
+        </div>
+        <div class="users-section">
+          <button href="" class="section-administration" id="section1">Administration</button>
+          <button class="section-partners" id="section2">General Partners</button>
+          <button class="section-managers" id="section3">Wealth Managers</button>
+        </div>
+        <div class="search-filters">
+          <div class="input__search">
+              <img src="./img/search.svg" alt="" class="input__img" />
+              <input
+                class="input"
+                type="search"
+                placeholder="Search Users.."
+              />
+            </div>
+          <button class="users-filters">
+            <img class="img-filters" src="./img/filter.png" alt="Filters">
+            <h3 class="nane-filters">Filters</h3>
+          </button>
+        </div>
+        <div class="users-info">
+          <div class="info-name">
+            <input type="checkbox" name="input_name" id="selectAll"> Name
+            <img src="./img/sort.png" alt="	&#8661;">
+          </div>
+          <div class="info-email">
+            <h3 class="email-name">Email</h3>
+            <img src="./img/sort.png" alt="">
+          </div>
+          <div class="info-role">
+            <h3 class="role-name">Role</h3>
+            <img src="./img/sort.png" alt="">
+          </div>
+          <div class="info-created">
+            <h3 class="created-name">Created on</h3>
+            <img src="./img/sort.png" alt="">
+          </div>
+          <div class="info-status">
+            <h3 class="status-name">Status</h3>
+            <img src="./img/sort.png" alt="">
+          </div>
+          <div class="info-setting"></div>
+        </div>
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-green">Active</div>
+          <button class="user-change" id="openBtn">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="profile__created">Изменить</button>
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status user-status-green">Active</div>
+        </div>
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-green">Active</div>
+          <button class="user-change" id="openBtn">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="profile__created">Изменить</button>
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status user-status-green">Active</div>
+        </div>       
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-green">Active</div>
+          <button class="user-change" id="openBtn">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="profile__created">Изменить</button>
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status user-status-green">Active</div>
+        </div>     
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-red">Inactive</div>
+          <button class="user-change">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status user-status-red">Inactive</div>
+        </div>        
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-green">Active</div>
+          <button class="user-change">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status">Active</div>
+        </div>
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-red">Inactive</div>
+          <button class="user-change">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status">Inactive</div>
+        </div>
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-green">Active</div>
+          <button class="user-change">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status">Active</div>
+        </div>        
+        <div class="user-info">
+          <div class="user-name">
+            <input type="checkbox" class="userCheckbox">
+            <img src="./img/img.png" alt="">
+            <p>Lesli Treeman</p></div>
+          <div class="user-email">example@email.com</div>
+          <div class="user-role">General Back Office</div>
+          <div class="user-created">8/30/14</div>
+          <div class="user-status-green">Active</div>
+          <button class="user-change">...</button>
+        </div>
+        <div class="user-info-setting close" id="myElement">
+          <button class="setting-close" id="closeBtn">
+            <img class="close-img" src="./img/delete.png" alt="x">
+          </button>
+          <div class="setting-foto">
+            <img class="foto-img" src="./img/img.png" alt="">
+          </div>
+          <div class="setting-name">
+            <p>Lesli Treeman</p>
+          </div>
+          <div class="setting-email">example@email.com</div>
+          <div class="setting-role">General Back Office</div>
+          <div class="setting-created">8/30/14</div>
+          <div class="setting-status">Active</div>
+        </div>        
+      </section>
+
+
+
+
+    </div>
+
+
+    <script src="./users.js"></script>
+  </body>
+</html>
